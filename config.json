@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggersync",
+        "uuid": 12821460,
+        "checksum": "611prq"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
